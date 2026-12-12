@@ -21,3 +21,7 @@ Published URL: https://testingwithmer-jpg.github.io/dummy-website/
 This is an editorial demo, not a live booking directory or paid ranking. Verify opening hours, prices, transport and local conditions before publication. Visa requirements vary by nationality; consult https://evisa.gov.vn/.
 
 Images are hotlinked from external publishers/CDNs. Confirm licence and hotlink permissions before commercial use.
+
+## Deployment
+
+This site is published with GitHub Pages using the workflow in `.github/workflows/deploy-pages.yml`.
