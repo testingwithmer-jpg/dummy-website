@@ -1,0 +1,1 @@
+GitHub Pages deployment is configured through `.github/workflows/deploy-pages.yml`. The workflow publishes the repository root on pushes to `main`.
