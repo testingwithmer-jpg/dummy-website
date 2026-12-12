@@ -1,0 +1,229 @@
+{
+  "country": "Vietnam",
+  "destinations": [
+    {
+      "name": "Hanoi",
+      "region": "North",
+      "tag": "Capital culture",
+      "image": "https://vietnamdecouverte.com/pic/blog/92c0a6bf-5087-4662-b327-1242634dea92.jpg",
+      "description": "Old merchant streets, lakeside mornings, coffee culture and extraordinary street food.",
+      "highlights": [
+        "Old Quarter",
+        "Hoan Kiem Lake",
+        "Temple of Literature"
+      ]
+    },
+    {
+      "name": "Ha Long Bay",
+      "region": "North",
+      "tag": "Limestone seascapes",
+      "image": "https://cdn2.veltra.com/ptr/20240510023313_682876180_3072_0.jpg",
+      "description": "A dramatic seascape of limestone karsts and sheltered coves. Check weather and cruise status.",
+      "highlights": [
+        "Overnight cruise",
+        "Kayaking",
+        "Cat Ba Island"
+      ]
+    },
+    {
+      "name": "Ninh Binh",
+      "region": "North",
+      "tag": "Karst country",
+      "image": "https://en-cdn.nhandan.vn/images/3c6b1d7d6cd77f0dc549536a41e2cb9b70a29dfb48b486f3bd9f1b1c0ff313d7ba57445842205ff2710a1ff656cef5b4592585bc6a7dad6253cc3e90941c9cb7710618423b2a9d30606df605abd22e75/trang-an-4232-1032.jpg.webp",
+      "description": "Rivers wind between limestone formations, rice fields and historic temples.",
+      "highlights": [
+        "Trang An",
+        "Tam Coc",
+        "Hang Mua"
+      ]
+    },
+    {
+      "name": "Hue",
+      "region": "Central",
+      "tag": "Imperial heritage",
+      "image": "https://bcp.cdnchinhphu.cn/zoom/670_420/344443456812359680/2024/7/17/hoian2-1721207362459315515441-0-0-750-1200-crop-17212073649241896012981.jpg",
+      "description": "Vietnam's former imperial capital, known for its citadel, royal tombs and distinctive cuisine.",
+      "highlights": [
+        "Imperial City",
+        "Perfume River",
+        "Thien Mu Pagoda"
+      ]
+    },
+    {
+      "name": "Hoi An",
+      "region": "Central",
+      "tag": "Lantern-lit old town",
+      "image": "https://bcp.cdnchinhphu.cn/zoom/670_420/344443456812359680/2024/7/17/hoian2-1721207362459315515441-0-0-750-1200-crop-17212073649241896012981.jpg",
+      "description": "A preserved trading port with yellow merchant houses, riverside lanes and nearby beaches.",
+      "highlights": [
+        "Ancient Town",
+        "An Bang Beach",
+        "Tra Que"
+      ]
+    },
+    {
+      "name": "Da Nang",
+      "region": "Central",
+      "tag": "Coast and city",
+      "image": "https://dananglove.net/images/banner_hoian.png",
+      "description": "A coastal city with long beaches, seafood and easy access to the Marble Mountains and Hoi An.",
+      "highlights": [
+        "My Khe Beach",
+        "Marble Mountains",
+        "Son Tra"
+      ]
+    },
+    {
+      "name": "Ho Chi Minh City",
+      "region": "South",
+      "tag": "Big-city energy",
+      "image": "https://static1.cafeland.vn/cafelandData/upload/tintuc/thitruong/2025/04/tuan-02/bat-dong-san-quy-12025-lua-da-ben-chu-ky-moi-chinh-thuc-kich-hoat-1744467952.jpg",
+      "description": "Explore historic landmarks, markets, museums and contemporary cafes in Vietnam's largest city.",
+      "highlights": [
+        "District 1",
+        "War Remnants Museum",
+        "Cholon"
+      ]
+    },
+    {
+      "name": "Mekong Delta",
+      "region": "South",
+      "tag": "River life",
+      "image": "https://images.squarespace-cdn.com/content/v1/5954229fa5790add5f5c0b37/b985ed1e-db45-4bd3-9f3a-02ddbc801fe9/Vietnamese-food-image.png?format=1500w",
+      "description": "A network of waterways, orchards and small towns where the river shapes daily life.",
+      "highlights": [
+        "Cai Rang market",
+        "Can Tho",
+        "Canal trips"
+      ]
+    },
+    {
+      "name": "Da Lat",
+      "region": "Highlands",
+      "tag": "Cool-climate escape",
+      "image": "https://dananglove.net/images/banner_hoian.png",
+      "description": "Pine-covered hills, flower farms, coffee estates and a cooler highland climate.",
+      "highlights": [
+        "Xuan Huong Lake",
+        "Coffee farms",
+        "Local markets"
+      ]
+    },
+    {
+      "name": "Phu Quoc",
+      "region": "South",
+      "tag": "Island time",
+      "image": "https://cdn2.veltra.com/ptr/20240510023313_682876180_3072_0.jpg",
+      "description": "A tropical island with beaches, fishing communities and boat trips to the southern archipelago.",
+      "highlights": [
+        "Long Beach",
+        "An Thoi islands",
+        "National Park"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "slug": "eat-drink",
+      "name": "Eat & Drink",
+      "description": "Regional dishes, market breakfasts, street-food favourites and Vietnamese coffee.",
+      "items": [
+        "Pho",
+        "Banh mi",
+        "Bun cha",
+        "Com tam",
+        "Banh xeo",
+        "Cao lau",
+        "Bun bo Hue",
+        "Goi cuon",
+        "Vietnamese iced coffee",
+        "Egg coffee"
+      ]
+    },
+    {
+      "slug": "stay",
+      "name": "Stay",
+      "description": "Choose a base that fits your trip, from heritage houses to beach resorts and city hotels.",
+      "items": [
+        "Hanoi Old Quarter",
+        "Hanoi West Lake",
+        "Hue riverside",
+        "Hoi An Ancient Town",
+        "An Bang Beach",
+        "Da Nang beachfront",
+        "Ho Chi Minh City District 1",
+        "District 3",
+        "Can Tho riverside",
+        "Phu Quoc west coast"
+      ]
+    },
+    {
+      "slug": "see-do",
+      "name": "See & Do",
+      "description": "Experiences and cultural highlights to build a memorable itinerary around.",
+      "items": [
+        "Trang An boat journey",
+        "Ha Long Bay cruise",
+        "Hoi An after dark",
+        "Hue Imperial City",
+        "Hanoi coffee crawl",
+        "Cu Chi Tunnels",
+        "Mekong Delta by boat",
+        "Phong Nha caves",
+        "Son Tra Peninsula",
+        "Ha Giang region"
+      ]
+    },
+    {
+      "slug": "shopping",
+      "name": "Shopping",
+      "description": "Craft, design, markets and locally made souvenirs worth seeking out.",
+      "items": [
+        "Hanoi Old Quarter",
+        "Dong Xuan Market",
+        "Hoi An tailors",
+        "Hoi An lanterns",
+        "Bat Trang ceramics",
+        "Saigon Square",
+        "Ben Thanh Market",
+        "Local coffee roasters",
+        "Lacquerware",
+        "Vietnamese design stores"
+      ]
+    },
+    {
+      "slug": "wellness",
+      "name": "Wellness",
+      "description": "Slow down with traditional treatments, beach mornings and nature walks.",
+      "items": [
+        "Traditional massage",
+        "Herbal foot baths",
+        "Da Nang beach mornings",
+        "Da Lat retreats",
+        "Hoi An bicycle rides",
+        "Yoga studios",
+        "Hot springs",
+        "Spa etiquette",
+        "Nature walks",
+        "Rest days"
+      ]
+    },
+    {
+      "slug": "neighbourhoods",
+      "name": "Neighbourhoods",
+      "description": "Explore Vietnam's cities at street level, one district at a time.",
+      "items": [
+        "Hanoi Old Quarter",
+        "Hanoi French Quarter",
+        "Hanoi West Lake",
+        "Hue Imperial precinct",
+        "Hoi An Ancient Town",
+        "Da Nang riverside",
+        "Ho Chi Minh City District 1",
+        "Cholon",
+        "Thao Dien",
+        "Can Tho riverfront"
+      ]
+    }
+  ]
+}
